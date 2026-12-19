@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Danilo...</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  animation: aparecer 2s ease;
+}
+
+h1 {
+  font-size: clamp(35px, 9vw, 65px);
+  color: #ff3030;
+  text-shadow: 0 0 25px red;
+  animation: pulsar 2s infinite;
+}
+
+p {
+  margin-top: 25px;
+  color: #888;
+  font-size: 17px;
+}
+
+@keyframes pulsar {
+  50% { transform: scale(1.08); }
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Danilo, vc é chato.</h1>
+  <p>Isso não é uma opinião. É um comunicado oficial.</p>
+</div>
+
+</body>
+</html>
